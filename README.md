@@ -1,6 +1,13 @@
+<!-- Animated Dark Neon Header Wave -->
 <div align="center">
-  <h1>Hi there, I'm Mohamed Wael 👋</h1>
-  <h3>Computer Science & AI Student | Aspiring Web & Mobile Developer</h3>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:4c1d95,80:be185d,100:06b6d4&height=210&section=header&text=Mohamed%20Wael&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20%26%20AI%20Student%20%7C%20Aspiring%20Web%20%26%20App%20Developer&descAlignY=62&descSize=17" width="100%" />
+</div>
+
+<!-- Typing Text Animation (Neon Cyan) -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Mohamed+Wael+%F0%9F%91%8B;Computer+Science+%26+AI+Student+%F0%9F%8E%93;Building+Computer+Vision+%26+AI+Projects+%F0%9F%A4%96;Diving+into+Web+%26+Mobile+Development+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
 </div>
 
 ---
@@ -8,45 +15,61 @@
 ### 👨‍💻 About Me
 - 🎓 Studying **Computer Science & Artificial Intelligence**.
 - 💻 Building projects in **Computer Vision**, **AI**, and **Systems**.
-- 🌱 Currently diving into **Web & Mobile App Development** (JavaScript, React, React Native).
+- 🌱 Currently learning **Web & Mobile App Development** (JavaScript, React, React Native).
 - 🤝 Open to collaborating on interesting open-source and academic projects.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages & Core:**
-<p align="left">
+<div align="center">
+  <p><b>Languages & Core</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,cpp,matlab,arduino,git,github,vscode,linux" />
+    <img src="https://skillicons.dev/icons?i=python,cpp,matlab,arduino,git,github,vscode,linux&theme=dark" />
   </a>
-</p>
-
-**Currently Learning (Web & Mobile):**
-<p align="left">
+  <br /><br />
+  <p><b>Currently Learning (Web & Mobile)</b></p>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react&theme=dark" />
   </a>
-</p>
+</div>
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Mohamed-Wael2311&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Wael2311&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mohamed-Wael2311&show_icons=true&theme=radical&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mohamed-Wael2311&layout=compact&theme=radical&hide_border=true" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohamed-Wael2311&theme=radical&hide_border=true" />
+</div>
+
+<br />
+
+<!-- Contribution Activity Graph (Matched to Radical Dark Theme) -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mohamed-Wael2311&bg_color=141321&color=fe428e&line=a9fef7&point=f8d847&area=true&hide_border=true" width="100%" />
 </div>
 
 ---
 
 ### 📫 Connect with Me
 
-<p align="left">
+<div align="center">
   <a href="mailto:mwael2311@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-141321?style=for-the-badge&logo=gmail&logoColor=fe428e" />
   </a>
-  <a href="https://linkedin.com/in/https://www.linkedin.com/in/mohamed-wael210/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-141321?style=for-the-badge&logo=linkedin&logoColor=00F7FF" />
   </a>
-</p>
+</div>
+
+<!-- Animated Dark Neon Footer Wave -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,40:be185d,80:4c1d95,100:0d1117&height=110&section=footer" width="100%" />
+</div>
