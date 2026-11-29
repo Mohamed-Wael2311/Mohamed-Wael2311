@@ -1,12 +1,12 @@
 <!-- Animated Dark Neon Header Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,40:4c1d95,80:be185d,100:06b6d4&height=210&section=header&text=Mohamed%20Wael&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20%26%20AI%20Student%20%7C%20Aspiring%20Web%20%26%20App%20Developer&descAlignY=62&descSize=17" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,20&height=200&section=header&text=Mohamed%20Wael&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20and%20AI%20Student%20-%20Web%20and%20App%20Developer&descAlignY=62&descSize=17" width="100%" />
 </div>
 
 <!-- Typing Text Animation (Neon Cyan) -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Mohamed+Wael+%F0%9F%91%8B;Computer+Science+%26+AI+Student+%F0%9F%8E%93;Building+Computer+Vision+%26+AI+Projects+%F0%9F%A4%96;Diving+into+Web+%26+Mobile+Development+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Mohamed+Wael+%F0%9F%91%8B;Computer+Science+%26+AI+Student+%F0%9F%8E%93;Building+Computer+Vision+%26+AI+Projects+%F0%9F%A4%96;Diving+into+Web+%26+Mobile+Development+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
@@ -46,7 +46,7 @@
 <br />
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mohamed-Wael2311&theme=radical&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=Mohamed-Wael2311&theme=radical&hide_border=true" />
 </div>
 
 <br />
@@ -71,5 +71,5 @@
 
 <!-- Animated Dark Neon Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,40:be185d,80:4c1d95,100:0d1117&height=110&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,20&height=110&section=footer" width="100%" />
 </div>
