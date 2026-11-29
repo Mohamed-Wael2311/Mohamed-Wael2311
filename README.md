@@ -71,7 +71,7 @@
   <a href="mailto:mwael2311@gmail.com">
     <img src="https://img.shields.io/badge/Email-141321?style=for-the-badge&logo=gmail&logoColor=fe428e" />
   </a>
-  <a href="https://linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
+  <a href="https://linkedin.com/in/www.linkedin.com/in/mohamed-wael210" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-141321?style=for-the-badge&logo=linkedin&logoColor=00F7FF" />
   </a>
 </div>
